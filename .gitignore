@@ -1,0 +1,45 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# OpenSim logs and heavy solver output dumps
+*.log
+opensim.log
+setup_analyze.xml.bak
+*.sto
+*.files.tsv
+
+# Raw experimental motion-capture datasets & local IK outputs (kept locally only)
+/1_S1 Bicep/
+/1_S1 Hammer/
+/2_S2 Bicep/
+/2_S2 Hammer/
+/3_S3 Bicep/
+/3_S3 Hammer/
+/4_S4 Bicep/
+/5_S5 Bicep/
+/6_S6 Bicep/
+/Opensim Elbow model/
+/kinematics/
+/_archive/
+/published_calibration/
+/verification/output/*/
+*.trc
+*.c3d
+*.mot
+!simulations/flexion_sweep_0_to_150.mot
